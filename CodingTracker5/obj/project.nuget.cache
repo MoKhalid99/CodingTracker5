@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "ufXADA6jmR4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mohamed khaled\\source\\repos\\CodingTracker5\\CodingTracker5\\CodingTracker5.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mohamed khaled\\.nuget\\packages\\microsoft.testplatform\\17.14.1\\microsoft.testplatform.17.14.1.nupkg.sha512",
+    "C:\\Users\\mohamed khaled\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512",
+    "C:\\Users\\mohamed khaled\\.nuget\\packages\\mstest.analyzers\\3.10.1\\mstest.analyzers.3.10.1.nupkg.sha512",
+    "C:\\Users\\mohamed khaled\\.nuget\\packages\\mstest.testframework\\3.10.1\\mstest.testframework.3.10.1.nupkg.sha512"
+  ],
+  "logs": []
+}
